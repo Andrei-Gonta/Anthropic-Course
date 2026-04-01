@@ -1,0 +1,25 @@
+# Fișiere de configurare sensibilă (IMPORTANT)
+.env
+.venv
+env/
+venv/
+ENV/
+auth.json
+secrets.py
+
+# Jupyter Notebook (puncte de control și cache)
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python (fisiere compilate)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows (fisiere de sistem inutile)
+Thumbs.db
+desktop.ini
+
+# IDE-uri (VS Code sau PyCharm)
+.vscode/
+.idea/
